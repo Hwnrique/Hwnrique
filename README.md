@@ -12,7 +12,7 @@ Olá! Sou Analista de Sistemas apaixonado pelo desenvolvimento de software moder
 
 -  **Formação:** Análise e Desenvolvimento de Sistemas.
 -  **Foco Atual:** Desenvolvimento Fullstack utlizando TypeScript, React e Banco de dados (MongoDB e PostgreeSQL).
--  **Áreas de Interesse:** Desenvolvimento Fullstack, Arquitetura de Software, Sistemas Web, Integração Hardware/Software.
+-  **Áreas de Interesse:** Desenvolvimento Fullstack/Backend, DevOps, Analista de Sistemas.
 -  **Idiomas:** Português (Nativo) e Inglês Técnico.
 
 <hr>
